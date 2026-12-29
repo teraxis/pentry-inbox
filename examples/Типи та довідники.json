@@ -1,0 +1,712 @@
+{
+  "format": "pentry-inbox-directories",
+  "version": 1,
+  "correspondenceTypes": [
+    {
+      "id": "",
+      "title": "Лист установи",
+      "description": "Офіційний лист органу влади, підприємства або іншої установи: є бланк, вихідний номер і підпис керівника.",
+      "enabled": true,
+      "register": 0,
+      "prompt": "Знайди реквізити листа на бланку та в підписі. Номер після слів «На №» — це номер іншого документа, не записуй його як вихідний.",
+      "fields": [
+        {
+          "id": 958,
+          "title": "outgoing_number",
+          "description": "Вихідний номер документа, без знака «№»",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 959,
+          "title": "outgoing_date",
+          "description": "Дата документа (дд.мм.рррр)",
+          "value": "",
+          "type": "Date",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 960,
+          "title": "sender",
+          "description": "Повна назва установи, яка надіслала лист",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 961,
+          "title": "signed_by",
+          "description": "Ім'я та прізвище того, хто підписав",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 155,
+          "title": "document_type",
+          "description": "Вид документа",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.document-kind",
+          "directoryColumnId": "example.document-kind.c1"
+        },
+        {
+          "id": 964,
+          "title": "summary",
+          "description": "Короткий зміст, одне речення",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        }
+      ]
+    },
+    {
+      "id": "",
+      "title": "Звернення громадянина",
+      "description": "Лист від фізичної особи: пропозиція, скарга, прохання або подяка. Бланка установи немає.",
+      "enabled": true,
+      "register": 1,
+      "prompt": "Визнач, хто звертається і чого просить. Якщо звернення переслала установа, заявник — це автор звернення, а не установа.",
+      "fields": [
+        {
+          "id": 959,
+          "title": "outgoing_date",
+          "description": "Дата документа (дд.мм.рррр)",
+          "value": "",
+          "type": "Date",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 965,
+          "title": "applicant",
+          "description": "Прізвище, ім'я та по батькові заявника",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 967,
+          "title": "applicant_category",
+          "description": "Категорія заявника",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.applicant-category",
+          "directoryColumnId": "example.applicant-category.c1"
+        },
+        {
+          "id": 108,
+          "title": "address",
+          "description": "Поштова адреса для відповіді",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 969,
+          "title": "question",
+          "description": "Головна тема звернення",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.subject",
+          "directoryColumnId": "example.subject.c1"
+        },
+        {
+          "id": 964,
+          "title": "summary",
+          "description": "Короткий зміст, одне речення",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        }
+      ]
+    },
+    {
+      "id": "",
+      "title": "Запит на інформацію",
+      "description": "Прохання надати інформацію або копії документів, зокрема запит адвоката чи журналіста.",
+      "enabled": true,
+      "register": 2,
+      "prompt": "Визнач, хто запитує, яку саме інформацію і куди надіслати відповідь.",
+      "fields": [
+        {
+          "id": 958,
+          "title": "outgoing_number",
+          "description": "Вихідний номер документа, без знака «№»",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 959,
+          "title": "outgoing_date",
+          "description": "Дата документа (дд.мм.рррр)",
+          "value": "",
+          "type": "Date",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 965,
+          "title": "applicant",
+          "description": "Хто запитує: ім'я або назва організації",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 967,
+          "title": "applicant_category",
+          "description": "Категорія заявника",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.applicant-category",
+          "directoryColumnId": "example.applicant-category.c1"
+        },
+        {
+          "id": 33,
+          "title": "email",
+          "description": "Електронна пошта для відповіді",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 964,
+          "title": "summary",
+          "description": "Короткий зміст, одне речення",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        }
+      ]
+    },
+    {
+      "id": "",
+      "title": "Документ у судовій справі",
+      "description": "Заява, клопотання або скарга учасника судової справи; у тексті є номер справи.",
+      "enabled": true,
+      "register": 0,
+      "prompt": "Номер справи бери з верхньої частини документа. Дату судового засідання не плутай із датою документа.",
+      "fields": [
+        {
+          "id": 159,
+          "title": "case_number",
+          "description": "Номер судової справи",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 959,
+          "title": "outgoing_date",
+          "description": "Дата документа (дд.мм.рррр)",
+          "value": "",
+          "type": "Date",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 960,
+          "title": "sender",
+          "description": "Хто подав документ: ім'я або назва",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 155,
+          "title": "document_type",
+          "description": "Вид документа",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.document-kind",
+          "directoryColumnId": "example.document-kind.c1"
+        },
+        {
+          "id": 983,
+          "title": "proceeding",
+          "description": "Вид судочинства",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": "example.proceeding",
+          "directoryColumnId": "example.proceeding.c1"
+        },
+        {
+          "id": 984,
+          "title": "hearing_date",
+          "description": "Дата судового засідання, якщо вказано (дд.мм.рррр)",
+          "value": "",
+          "type": "Date",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        },
+        {
+          "id": 964,
+          "title": "summary",
+          "description": "Короткий зміст, одне речення",
+          "value": "",
+          "type": "String",
+          "fields": null,
+          "isIndexedArray": false,
+          "directoryId": null,
+          "directoryColumnId": null
+        }
+      ]
+    }
+  ],
+  "directoryLinks": [
+    {
+      "id": "example.document-kind",
+      "source": "Довідники",
+      "title": "Вид документа",
+      "columns": [
+        {
+          "id": "example.document-kind.c0",
+          "title": "№"
+        },
+        {
+          "id": "example.document-kind.c1",
+          "title": "Назва"
+        },
+        {
+          "id": "example.document-kind.c2",
+          "title": "Код"
+        }
+      ]
+    },
+    {
+      "id": "example.applicant-category",
+      "source": "Довідники",
+      "title": "Категорія заявника",
+      "columns": [
+        {
+          "id": "example.applicant-category.c0",
+          "title": "№"
+        },
+        {
+          "id": "example.applicant-category.c1",
+          "title": "Назва"
+        }
+      ]
+    },
+    {
+      "id": "example.subject",
+      "source": "Довідники",
+      "title": "Тема звернення",
+      "columns": [
+        {
+          "id": "example.subject.c0",
+          "title": "№"
+        },
+        {
+          "id": "example.subject.c1",
+          "title": "Назва"
+        }
+      ]
+    },
+    {
+      "id": "example.proceeding",
+      "source": "Довідники",
+      "title": "Вид судочинства",
+      "columns": [
+        {
+          "id": "example.proceeding.c0",
+          "title": "№"
+        },
+        {
+          "id": "example.proceeding.c1",
+          "title": "Назва"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "example",
+      "title": "Довідники",
+      "directories": [
+        {
+          "id": "example.document-kind",
+          "title": "Вид документа",
+          "columns": [
+            {
+              "id": "example.document-kind.c0",
+              "title": "№"
+            },
+            {
+              "id": "example.document-kind.c1",
+              "title": "Назва"
+            },
+            {
+              "id": "example.document-kind.c2",
+              "title": "Код"
+            }
+          ],
+          "records": [
+            {
+              "id": "example.document-kind.r0",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "1"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Лист"
+                },
+                "example.document-kind.c2": {
+                  "uk": "101"
+                }
+              }
+            },
+            {
+              "id": "example.document-kind.r1",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "2"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Відповідь на запит"
+                },
+                "example.document-kind.c2": {
+                  "uk": "102"
+                }
+              }
+            },
+            {
+              "id": "example.document-kind.r2",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "3"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Заява"
+                },
+                "example.document-kind.c2": {
+                  "uk": "103"
+                }
+              }
+            },
+            {
+              "id": "example.document-kind.r3",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "4"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Клопотання"
+                },
+                "example.document-kind.c2": {
+                  "uk": "104"
+                }
+              }
+            },
+            {
+              "id": "example.document-kind.r4",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "5"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Скарга"
+                },
+                "example.document-kind.c2": {
+                  "uk": "105"
+                }
+              }
+            },
+            {
+              "id": "example.document-kind.r5",
+              "values": {
+                "example.document-kind.c0": {
+                  "uk": "6"
+                },
+                "example.document-kind.c1": {
+                  "uk": "Інше"
+                },
+                "example.document-kind.c2": {
+                  "uk": "199"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "example.applicant-category",
+          "title": "Категорія заявника",
+          "columns": [
+            {
+              "id": "example.applicant-category.c0",
+              "title": "№"
+            },
+            {
+              "id": "example.applicant-category.c1",
+              "title": "Назва"
+            }
+          ],
+          "records": [
+            {
+              "id": "example.applicant-category.r0",
+              "values": {
+                "example.applicant-category.c0": {
+                  "uk": "1"
+                },
+                "example.applicant-category.c1": {
+                  "uk": "Громадянин"
+                }
+              }
+            },
+            {
+              "id": "example.applicant-category.r1",
+              "values": {
+                "example.applicant-category.c0": {
+                  "uk": "2"
+                },
+                "example.applicant-category.c1": {
+                  "uk": "Адвокат"
+                }
+              }
+            },
+            {
+              "id": "example.applicant-category.r2",
+              "values": {
+                "example.applicant-category.c0": {
+                  "uk": "3"
+                },
+                "example.applicant-category.c1": {
+                  "uk": "Юридична особа"
+                }
+              }
+            },
+            {
+              "id": "example.applicant-category.r3",
+              "values": {
+                "example.applicant-category.c0": {
+                  "uk": "4"
+                },
+                "example.applicant-category.c1": {
+                  "uk": "Орган влади"
+                }
+              }
+            },
+            {
+              "id": "example.applicant-category.r4",
+              "values": {
+                "example.applicant-category.c0": {
+                  "uk": "5"
+                },
+                "example.applicant-category.c1": {
+                  "uk": "Журналіст"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "example.subject",
+          "title": "Тема звернення",
+          "columns": [
+            {
+              "id": "example.subject.c0",
+              "title": "№"
+            },
+            {
+              "id": "example.subject.c1",
+              "title": "Назва"
+            }
+          ],
+          "records": [
+            {
+              "id": "example.subject.r0",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "1"
+                },
+                "example.subject.c1": {
+                  "uk": "Робота установи"
+                }
+              }
+            },
+            {
+              "id": "example.subject.r1",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "2"
+                },
+                "example.subject.c1": {
+                  "uk": "Строки розгляду"
+                }
+              }
+            },
+            {
+              "id": "example.subject.r2",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "3"
+                },
+                "example.subject.c1": {
+                  "uk": "Доступ до інформації"
+                }
+              }
+            },
+            {
+              "id": "example.subject.r3",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "4"
+                },
+                "example.subject.c1": {
+                  "uk": "Запис на прийом"
+                }
+              }
+            },
+            {
+              "id": "example.subject.r4",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "5"
+                },
+                "example.subject.c1": {
+                  "uk": "Подяка"
+                }
+              }
+            },
+            {
+              "id": "example.subject.r5",
+              "values": {
+                "example.subject.c0": {
+                  "uk": "6"
+                },
+                "example.subject.c1": {
+                  "uk": "Інше"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "example.proceeding",
+          "title": "Вид судочинства",
+          "columns": [
+            {
+              "id": "example.proceeding.c0",
+              "title": "№"
+            },
+            {
+              "id": "example.proceeding.c1",
+              "title": "Назва"
+            }
+          ],
+          "records": [
+            {
+              "id": "example.proceeding.r0",
+              "values": {
+                "example.proceeding.c0": {
+                  "uk": "1"
+                },
+                "example.proceeding.c1": {
+                  "uk": "Цивільне"
+                }
+              }
+            },
+            {
+              "id": "example.proceeding.r1",
+              "values": {
+                "example.proceeding.c0": {
+                  "uk": "2"
+                },
+                "example.proceeding.c1": {
+                  "uk": "Господарське"
+                }
+              }
+            },
+            {
+              "id": "example.proceeding.r2",
+              "values": {
+                "example.proceeding.c0": {
+                  "uk": "3"
+                },
+                "example.proceeding.c1": {
+                  "uk": "Адміністративне"
+                }
+              }
+            },
+            {
+              "id": "example.proceeding.r3",
+              "values": {
+                "example.proceeding.c0": {
+                  "uk": "4"
+                },
+                "example.proceeding.c1": {
+                  "uk": "Кримінальне"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
